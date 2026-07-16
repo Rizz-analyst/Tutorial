@@ -1,4 +1,0 @@
-
-
-[A[AThis is a sample text file, text is ok
-[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C
