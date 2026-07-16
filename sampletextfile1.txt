@@ -1,5 +1,5 @@
 
 
-[A[This is a sample text file, text is ok.file updating.
+This is a sample text file, text is ok.file updating.
 some new code changes update.
-[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C
+updating directly on remote repo.
